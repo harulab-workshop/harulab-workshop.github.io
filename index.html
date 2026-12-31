@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light">
+<title>하루랩공방 — 앱과 개인정보처리방침</title>
+<meta name="description" content="하루랩공방이 만드는 앱을 소개하고, 앱별 개인정보처리방침을 한곳에 모아 두었습니다. 부울경 아이랑 알리미, 30초 두뇌오락실, 0원 체험레이더(준비 중).">
+<style>
+  :root {
+    --cream: #fff8ec;
+    --cream-2: #ffe8c9;
+    --orange: #d9611a;
+    --orange-soft: #fff0dd;
+    --mint: #1e8a78;
+    --mint-soft: #e4f5ef;
+    --navy: #1b2a41;
+    --text: #2b3440;
+    --muted: #5f6b78;
+    --line: #ecdfcb;
+    --card: #ffffff;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    background:
+      radial-gradient(900px 420px at 92% -120px, var(--cream-2) 0%, rgba(255,232,201,0) 70%),
+      radial-gradient(700px 360px at -10% 0%, var(--mint-soft) 0%, rgba(228,245,239,0) 70%),
+      var(--cream);
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", "Nanum Gothic", "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 18px 56px; }
+
+  header.hero { padding: 44px 4px 18px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px 6px 8px;
+    font-size: 13.5px; font-weight: 700; color: var(--navy);
+    box-shadow: 0 2px 10px rgba(30, 50, 70, .05);
+  }
+  .badge .dot {
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--orange); color: #fff; display: inline-grid; place-items: center;
+    font-size: 14px; line-height: 1;
+  }
+  h1 {
+    margin: 16px 0 8px;
+    font-size: clamp(26px, 5.6vw, 36px);
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+  }
+  .lead { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .lead strong { color: var(--navy); }
+
+  h2.section-title {
+    margin: 30px 0 12px;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    color: var(--navy);
+  }
+  h2.section-title .no { color: var(--orange); font-weight: 800; margin-right: 6px; }
+
+  .cards { display: grid; gap: 14px; }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 20px 22px;
+    box-shadow: 0 3px 14px rgba(40, 55, 70, .04);
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover, .card:focus-visible { border-color: var(--orange); transform: translateY(-1px); outline: none; }
+  .card .tag {
+    display: inline-block; font-size: 12.5px; font-weight: 700;
+    color: var(--mint); background: var(--mint-soft);
+    border-radius: 999px; padding: 1px 10px; margin-bottom: 8px;
+  }
+  .card .tag.soon { color: var(--orange); background: var(--orange-soft); }
+  .card h3 { margin: 0 0 4px; font-size: 20px; color: var(--navy); line-height: 1.4; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; }
+  .card .pkg { display: block; color: var(--muted); font-size: 12.5px; margin-bottom: 10px; }
+  .card .go { color: var(--orange); font-weight: 700; font-size: 14.5px; }
+  .card .go::after { content: " →"; }
+
+  .about {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 20px 22px; margin-top: 8px;
+    box-shadow: 0 3px 14px rgba(40, 55, 70, .035);
+  }
+  .about p { margin: 8px 0; font-size: 15px; }
+  .about ul { margin: 8px 0 4px; padding-left: 1.3em; font-size: 15px; }
+  .about li { margin: 4px 0; }
+  .about li::marker { color: var(--orange); }
+  .about strong { color: var(--navy); }
+
+  .contact {
+    background: linear-gradient(150deg, #fff3e2 0%, #ffe6c6 100%);
+    border: 1px solid #f4d6ae;
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-top: 18px;
+    font-size: 15px;
+  }
+  .contact b { color: var(--navy); }
+  .contact a { color: var(--orange); font-weight: 700; }
+  footer { margin-top: 26px; text-align: center; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); }
+  footer .dotsep { margin: 0 6px; color: #cbb99e; }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 14px 44px; }
+    header.hero { padding: 30px 2px 12px; }
+    .card { padding: 17px 16px; border-radius: 14px; }
+    .about, .contact { padding: 17px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="badge"><span class="dot" aria-hidden="true">★</span> 하루랩공방 · Harulab Workshop</span>
+    <h1>하루랩공방</h1>
+    <p class="lead">하루랩공방이 만드는 앱을 소개하고, 앱별 <strong>개인정보처리방침</strong>을 이곳에 모아 두었습니다.</p>
+  </header>
+
+  <main>
+    <h2 class="section-title" id="apps"><span class="no">01</span>앱 소개</h2>
+    <div class="cards">
+      <a class="card" href="./buulkyung-kids/">
+        <span class="tag">Android 앱</span>
+        <h3>부울경 아이랑 알리미</h3>
+        <span class="pkg">com.buulkyung.kidsalarm</span>
+        <p>부산·김해·울산·경주·양산 지역의 아이 나들이·공공예약·시즌 할인 공고를 모아 알려 주는 앱</p>
+        <span class="go">개인정보처리방침 보기</span>
+      </a>
+
+      <a class="card" href="./brain-arcade-30/">
+        <span class="tag">Android 게임</span>
+        <h3>30초 두뇌오락실</h3>
+        <span class="pkg">com.harulab.brainarcade30</span>
+        <p>하루 30초, 두뇌 미니게임 4종으로 오늘의 등급과 두뇌 나이를 확인하는 게임</p>
+        <span class="go">개인정보처리방침 보기</span>
+      </a>
+
+      <a class="card" href="./trial-radar/">
+        <span class="tag soon">출시 준비 중</span>
+        <h3>0원 체험레이더</h3>
+        <span class="pkg">trial-radar</span>
+        <p>무료 체험단과 0원 이벤트를 한곳에 모아 알려 줄 앱을 준비하고 있습니다.</p>
+        <span class="go">준비 중 안내 보기</span>
+      </a>
+    </div>
+
+    <h2 class="section-title" id="studio"><span class="no">02</span>스튜디오 소개</h2>
+    <section class="about" aria-label="스튜디오 소개">
+      <p><strong>하루랩공방</strong>은 매일의 작은 불편을 덜어 주는 앱을 만드는 스튜디오입니다.</p>
+      <ul>
+        <li><strong>부울경 아이랑 알리미</strong> — 부울경 부모님을 위한 아이 나들이·공공예약·시즌 할인 알림 앱</li>
+        <li><strong>30초 두뇌오락실</strong> — 한 판 30초면 끝나는 레트로 픽셀 두뇌 미니게임 모음</li>
+        <li><strong>0원 체험레이더</strong> — 무료 체험단·0원 이벤트를 모아 주는 앱 (출시 준비 중)</li>
+      </ul>
+      <p>부울경 아이랑 알리미와 30초 두뇌오락실은 회원가입 없이 바로 쓸 수 있고, 개발자가 운영하는 서버에 개인정보를 모으지 않습니다. 앱별 개인정보 처리 내용은 위 카드에서 확인하실 수 있습니다.</p>
+    </section>
+  </main>
+
+  <section class="contact" aria-label="문의처">
+    <b>개발자</b> · 하루랩공방<br>
+    <b>문의 이메일</b> · <a href="mailto:wisdomkmin@gmail.com">wisdomkmin@gmail.com</a>
+  </section>
+
+  <footer>
+    <p>© 2026 하루랩공방<span class="dotsep">·</span><a href="./app-ads.txt">app-ads.txt</a></p>
+  </footer>
+</div>
+</body>
+</html>
