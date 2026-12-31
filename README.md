@@ -27,4 +27,4 @@ trial-radar/index.html        0원 체험레이더 출시 준비 중 안내
 
 ## 문의
 
-하루랩공방 · buulkyungkids@gmail.com
+하루랩공방 · buulkyung.kids@gmail.com
